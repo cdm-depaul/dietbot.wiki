@@ -4,7 +4,7 @@ For the next stage, we will focus on improving the generation of empathetic resp
 
 ==================================================
 
-In addition to the [IAFOR Undergraduate Research Symposium 2025 in Tokyo](https://iurs.iafor.org/tokyo2025/) for Joshua (a 250-word abstract; Submission due: Friday, August 22; more info below), I'd like to try <b>LREC 2026</b> (submission due Oct 17, 2025) [LREC 2026](https://lrec2026.info/), on a use/application of conversational data/resource. 
+In addition to the [IAFOR Undergraduate Research Symposium 2025 in Tokyo](https://iurs.iafor.org/tokyo2025/) for Joshua (a 250-word abstract; Submission due: Friday, August 22; more info below), I'd like to try [<b>LREC 2026</b>](https://lrec2026.info/) (submission due Oct 17, 2025), on a use/application of conversational data/resource. 
 
 * [IAFOR Undergraduate Research Symposium 2025 in Tokyo](https://iurs.iafor.org/tokyo2025/)
 
