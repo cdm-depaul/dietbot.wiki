@@ -1,2 +1,18 @@
 I've collected the following so far.  Please read ALL of them.
 
+* Evaluation of LLMs responses in clinical settings
+> **_"An evaluation framework for clinical use of large language models in patient interaction tasks"_** (2024), [full paper;view-only](https://www.nature.com/articles/s41591-024-03328-5.epdf?sharing_token=1JH_-EBBr0dgsopJ8SO2vNRgN0jAjWel9jnR3ZoTv0OKs5obHw0_mYFLvEa67MvpvKCY2KERhpqsxsqrLQ8dStWfdzTmWBEtcfUFCfxxgTkbGmsLe6mEdyLU8-s4tyQzzamKwxDraH7U3-QunvkHORj_ao7RZpvD_vbvUmkdOVI%3D), [<b>OpenReview of the full paper</b>](https://openreview.net/forum?id=Bk2nbTDtm8) (very interesting!), [2-page poster abstract](https://openreview.net/forum?id=Bk2nbTDtm8), [<b>Github dataset site</b>](https://openreview.net/forum?id=Bk2nbTDtm8) (from where we'll use the <b>datasets</b> under 'data'; training/validation/test sets), [ACL 2023 ClinicalNLP workshop](https://clinical-nlp.github.io/2023/program.html)
+
+> _**"Using clinical Natural Language Processing for health outcomes research: Overview and actionable suggestions for future advances"**_ (2018), [full journal paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC6986921/) -- general but seminal paper on clinical NLP, "Here we provide a broad summary and outline of the challenging issues involved in defining appropriate intrinsic and extrinsic evaluation methods for NLP research that is to be used for clinical outcomes research, and vice versa."  Good to cite as a reference (particularly since it's written by NIH).
+
+> Papers published in <b>ACL 2023 ClinicalNLP workshop</b> (2023), [Workshop program](https://clinical-nlp.github.io/2023/program.html).  Several intersting papers!!!
+
+> _**"Assessing Empathy in Large Language Models with Real-World Physician-Patient Interactions"**_ (May 2024, arXive only yet, [arXiv:2405.16402](https://arxiv.org/abs/2405.16402), https://arxiv.org/pdf/2405.16402).  Abstract snippet: " This study investigates an intriguing question Can ChatGPT respond with a greater degree of empathy than those typically offered by physicians? To answer this question, we collect a de-identified dataset of patient messages and physician responses from Mayo Clinic and generate alternative replies using ChatGPT." -- but **assessing/evaluation only**.
+
+> _**"Dr.Copilot: A Multi-Agent Prompt Optimized Assistant for Improving Patient-Doctor Communication in Romanian"**_ (July 2025, arXive only yet, [arXiv:2507.11299](https://arxiv.org/abs/2507.11299), https://arxiv.org/pdf/2507.11299).  Abstract snippet: "we introduce Dr.Copilot , a multi-agent large language model (LLM) system that supports Romanian-speaking doctors by evaluating and enhancing the presentation quality of their written responses. Rather than assessing medical correctness, Dr.Copilot provides feedback along 17 interpretable axes." -- but **assessing/evaluation only** again.
+
+> 
+
+
+
+
