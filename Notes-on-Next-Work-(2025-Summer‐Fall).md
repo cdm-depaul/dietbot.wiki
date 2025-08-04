@@ -41,6 +41,7 @@ However, there are several challenging issues.
 1. Most importantly, conversation data consists of a series of <b>turn-taking</b>, paired dialogues (between the doctor and the patient).  This style of data fits well for learning encoder-decoder models (one patient utterance -> one doctor's response).  This scheme is similar to Machine Translation.
 However, the backend LLM in our system is a decoder-only model (which only generates outputs, though based on prompts).  So <b>we must craft our own training dataset from the original dataset, carefully</b>, for our purpose.
 2. Another big challenge is to incorporate conversation <b>history</b>.  The turn-taking dialogue scheme in above assumes that each dialogue is independent from other dialogues, i.e., NO HISTORY.  But we want to incorporate conversation history in the training (!) of the LLM model.
+Facilitating memory in LLMs (how to) in general requires considerable planning (e.g., if it would be supported natively in the model, or in some other way outside the model).
 
 The second issue of <b>fine-tuning with conversation history</b> may become the biggest contribution of our work.
 
