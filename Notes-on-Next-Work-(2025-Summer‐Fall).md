@@ -23,9 +23,10 @@ Doctor: Here in the E R, we'll do a thorough exam and eval to make sure nothing 
 Patient: Thank. Will the nurse be in soon? 
 Doctor: Yes, she'll be right in as soon as the order is placed. It shouldn't be more than a few minutes. If it takes longer, then please ring the call bell."</pre>
 
-It seems these kinds of doctor-patient dialogue datasets are used to <b>evaluate</b> LLMs, measuring the LLM responses on 
+It seems these kinds of doctor-patient dialogue datasets are used to <b>evaluate</b> LLMs, measuring the LLM responses primarily on 
 1. Empathetic clinical responses/interactions
-2. (Medical) Diagnostic accuracy 
+2. Summarization of clinical nodes
+3. (Medical) Diagnostic accuracy 
 
 using the human doctor's responses as the ground truth. Some previous works are listed below.
 
