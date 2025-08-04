@@ -1,5 +1,3 @@
-## Notes on the next work (2025 Summer-Fall)
-
 For the next stage, we will focus on improving the generation of empathetic responses.  In particular, we aim to generate conversation responses (from the bot) that, in addition to being empathetic, sound more natural and smooth like a real-world doctor-patient conversation.  
 
 To that goal, we will fine-tune the backend LLM ('Jarvis', currently a Gemma3n model) with a doctor-patient conversation dataset -- in particular, the [**"MTS-Dialog dataset"**](https://github.com/abachaa/MTS-Dialog/tree/main) used in [ACL 2023 Workshop on 'ClinicalNLP 2023](https://clinical-nlp.github.io/2023/program.html)', shared task [MEDIQA-Chat Tasks](https://sites.google.com/view/mediqa2023/clinicalnlp-mediqa-chat-2023) (the conversation-generation track, "Note2Dialogue Generation").
