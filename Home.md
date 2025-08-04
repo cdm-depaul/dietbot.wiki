@@ -1,1 +1,3 @@
 For the next stage, we will focus on improving the generation of empathetic responses. In particular, we aim to generate conversation responses (from the bot) that, in addition to being empathetic, sound more natural and smooth like a real-world doctor-patient conversation.
+
+[August 3, 2025 NT] I've created two pages on this Github Wiki site.  Feel free to add/revise in any way you like.  But importantly, you should READ ALL entries of EACH PAGE.  This is going to be a real research project!!!
