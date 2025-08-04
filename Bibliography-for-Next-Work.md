@@ -1,6 +1,12 @@
 I've collected the following so far.  Please read ALL of them.
 
-* Evaluation of LLMs responses in clinical settings
+* **Zero/One/Few-shot/Fine-tuning** Learning
+
+> "WangLab at MEDIQA-Chat 2023: Clinical Note Generation from Doctor-Patient Conversations using Large Language Models" (2023).  [Published in the ClinicalNLP @ ACL 2023 Workshop](https://arxiv.org/pdf/2305.02220). This may be the closest to our work!!! Abstract snippet: "We report results for two approaches: the first fine-tunes a pre-trained language model (PLM) on the shared task data, and the second uses few-shot in-context learning (ICL) with a large language model (LLM). Both achieve high performance as measured by automatic metrics (e.g. ROUGE, BERTScore) and ranked second and first, respectively, of all submissions to the shared task. Expert human scrutiny indicates that notes generated via the ICL-based approach with GPT-4 are preferred about as often as human-written notes, making it a promising path toward automated note generation from doctor-patient conversations."
+
+> "Affect Recognition in Conversations Using Large Language Models" (2024) [Published in [SIGDIAL 2024](https://2024.sigdial.org/)].
+
+* **Evaluation** of LLMs responses in clinical settings
 > **_"An evaluation framework for clinical use of large language models in patient interaction tasks"_** (2024), [full paper;view-only](https://www.nature.com/articles/s41591-024-03328-5.epdf?sharing_token=1JH_-EBBr0dgsopJ8SO2vNRgN0jAjWel9jnR3ZoTv0OKs5obHw0_mYFLvEa67MvpvKCY2KERhpqsxsqrLQ8dStWfdzTmWBEtcfUFCfxxgTkbGmsLe6mEdyLU8-s4tyQzzamKwxDraH7U3-QunvkHORj_ao7RZpvD_vbvUmkdOVI%3D), [<b>OpenReview of the full paper</b>](https://openreview.net/forum?id=Bk2nbTDtm8) (very interesting!), [2-page poster abstract](https://openreview.net/forum?id=Bk2nbTDtm8), [<b>Github dataset site</b>](https://openreview.net/forum?id=Bk2nbTDtm8) (from where we'll use the <b>datasets</b> under 'data'; training/validation/test sets), [ACL 2023 ClinicalNLP workshop](https://clinical-nlp.github.io/2023/program.html)
 
 > _**"Using clinical Natural Language Processing for health outcomes research: Overview and actionable suggestions for future advances"**_ (2018), [full journal paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC6986921/) -- general but seminal paper on clinical NLP, "Here we provide a broad summary and outline of the challenging issues involved in defining appropriate intrinsic and extrinsic evaluation methods for NLP research that is to be used for clinical outcomes research, and vice versa."  Good to cite as a reference (particularly since it's written by NIH).
@@ -11,7 +17,6 @@ I've collected the following so far.  Please read ALL of them.
 
 > _**"Dr.Copilot: A Multi-Agent Prompt Optimized Assistant for Improving Patient-Doctor Communication in Romanian"**_ (July 2025, arXive only yet, [arXiv:2507.11299](https://arxiv.org/abs/2507.11299), https://arxiv.org/pdf/2507.11299).  Abstract snippet: "we introduce Dr.Copilot , a multi-agent large language model (LLM) system that supports Romanian-speaking doctors by evaluating and enhancing the presentation quality of their written responses. Rather than assessing medical correctness, Dr.Copilot provides feedback along 17 interpretable axes." -- but **assessing/evaluation only** again.
 
-> 
 
 
 
