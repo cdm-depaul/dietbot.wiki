@@ -1,1 +1,1 @@
-Welcome to the dietbot wiki!
+For the next stage, we will focus on improving the generation of empathetic responses. In particular, we aim to generate conversation responses (from the bot) that, in addition to being empathetic, sound more natural and smooth like a real-world doctor-patient conversation.
