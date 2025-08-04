@@ -1,6 +1,6 @@
 I've collected the following so far.  Please read ALL of them.
 
-## * **Zero/One/Few-shot In-Context Learning (ICL)/Fine-tuning** Learning
+## * **Zero/One/Few-shot In-Context Learning (ICL)/Fine-Tuning** Learning
 
 > _**"WangLab at MEDIQA-Chat 2023: Clinical Note Generation from Doctor-Patient Conversations using Large Language Models"**_ (2023).  [Published in the ClinicalNLP @ ACL 2023 Workshop] (https://arxiv.org/pdf/2305.02220). <b>This paper</b> may be the closest to our work!!!</b> <br>
 Abstract snippet: "We report results for two approaches: the first <b>fine-tunes a pre-trained language model (PLM) on the shared task data</b>, and the second uses <b>few-shot in-context learning (ICL) with a large language model (LLM)</b>. Both achieve high performance as measured by automatic metrics (e.g. ROUGE, BERTScore) and ranked second and first, respectively, of all submissions to the shared task. Expert human scrutiny indicates that notes generated via the ICL-based approach with GPT-4 are preferred about as often as human-written notes, making it a promising path toward automated note generation from doctor-patient conversations."
