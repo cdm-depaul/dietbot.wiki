@@ -28,7 +28,7 @@ It seems these kinds of doctor-patient dialogue datasets are used to <b>evaluate
 2. Summarization of clinical nodes
 3. (Medical) Diagnostic accuracy 
 
-using the human doctor's responses (or clinician's notes) as the ground truth. Some previous works are listed below.
+using the human doctor's responses (or clinician's notes) as the gold standard, ground truth. Some previous works are listed below.
 
 The important point is that there has not been much work (at all) that tried to fine-tune LLMs to generate empathetic responses using a conversational dataset.  Note:
 * Some previous work attempted to make LLMs generate empathetic responses <b>in general</b> (using available 'empathy' or 'emotion', not conversational, datasets).  Most of them applied supervised fine-tuning (SFT) on encoder-decoder models (so the model output is compared against the ground truth response in the data).
