@@ -1,4 +1,4 @@
-My CoPilot search (8/4/2025).  I'm interested in using the dictated audio transcripts.
+My CoPilot search (8/4/2025).  I'm interested in using the dictated audio transcripts (item 2 and 3).
 
 Here are some datasets specifically focused on diabetes-related conversations that could be useful for training your chatbot:
 
